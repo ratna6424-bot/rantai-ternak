@@ -1,0 +1,8 @@
+{
+  "name": "Remix Rantai Ternak",
+  "description": "Aplikasi pembelajaran digital interaktif Dasar-Dasar Agribisnis Ternak Kelas X Fase E SMK: Alur Rantai Pasok Agribisnis Ternak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
